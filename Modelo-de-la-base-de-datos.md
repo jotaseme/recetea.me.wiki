@@ -1,0 +1,1 @@
+![BBDD-Model](https://github.com/jotaseme/recetea.me/blob/master/bbdd_model.jpg)
