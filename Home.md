@@ -11,6 +11,6 @@ Se pretende desarrollar una aplicación móvil que permita al usuario crear y/o 
 * Swagger para la especificación de la api 
 
 ### Fase 1.
-* Modelo de datos
+* [Modelo de la base de datos](https://github.com/jotaseme/recetea.me/wiki/Modelo-de-la-base-de-datos)
 * [Features](https://github.com/jotaseme/recetea.me/wiki/Features-Recetea.me)
 * [Prototipo de interfaz](https://github.com/jotaseme/recetea.me/wiki/Prototipo-de-interfaz)
