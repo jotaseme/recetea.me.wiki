@@ -12,6 +12,5 @@ Se pretende desarrollar una aplicación móvil que permita al usuario crear y/o 
 
 ### Fase 1.
 * Modelo de datos
-* Scrapper de web existente
-* Requisitos
+* [Features](https://github.com/jotaseme/recetea.me/wiki/Features-Recetea.me)
 * [Prototipo de interfaz](https://github.com/jotaseme/recetea.me/wiki/Prototipo-de-interfaz)
