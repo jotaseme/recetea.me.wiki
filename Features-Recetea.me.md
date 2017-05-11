@@ -1,4 +1,4 @@
-# Features Recetea.me
+
 * [Feature-00] Diseño arquitectura de la aplicación
 * [Feature-01] Diseño de la base de datos / Entidades de Symfony
 * [Feature-02] Desarrollo de un web scrapper web - Estimado: 2H | Real: 4H
