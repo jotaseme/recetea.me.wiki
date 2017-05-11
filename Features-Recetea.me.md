@@ -6,6 +6,8 @@
     2. Detalle de una receta - Estimado 1H | Real: 1H
     3. Creación de una receta - Estimado 3H | Real: 6H
 * [Feature-03] Gestión de categorías desde la API:
+    1. Listado de todas las categorias- Estimado: 30M | Real: 30M
+    2. Listad de recetas a partir de una categoria - Estimado 1H | Real: 1H
 * [Feature-04] Gestión de usuarios
 * [Feature-05] Gestión del área de administrador
 * [Feature-06] Gestión de listas de recetas favoritas
